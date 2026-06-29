@@ -1,0 +1,711 @@
+canonical_identifier: bkk:krp/KR3eb040/v1
+canonical_location: https://kanripo.org/bkk/KR3eb040/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 脈語
+  identifiers:
+    krp: KR3eb040
+  tags:
+    kr-categories: KR3eb
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eb040.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eb040_000.yaml, hash: 'sha256:ff67eafaeb543a48198c7f3e7fe1403923d39395212631faf52a3cb842c403b0'}
+  - {seq: 1, filename: KR3eb040_001.yaml, hash: 'sha256:e78e2f628da822e9e1f1bf35f9120fd33b575c11cc7fda2fda30fd97de50d192'}
+  - {seq: 3, filename: KR3eb040_003.yaml, hash: 'sha256:495808ebc8857cb32e202f7bdc1f74b93bbd32cfaceed7349422528d1aea854a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eb040_000.markers.yaml, hash: 'sha256:c4f0a7e7231c7a0ebd984fcd6496be81c080693cdaddaf88cf3fc4cd849297f9'}
+  - {seq: 1, role: markers, filename: assets/KR3eb040_001.markers.yaml, hash: 'sha256:d00070414e1c96878ab9b72b28e8ff72b0461a8439109b6c5e2ad85d57590438'}
+  - {seq: 3, role: markers, filename: assets/KR3eb040_003.markers.yaml, hash: 'sha256:8676a05261c5487cc69f8be3b1ebdadc1f24dda3e803aceb8e0dd7d8592362a1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eb040_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 357
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 4171
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 4171
+  label: 下學篇
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d2
+    span:
+    - body
+    - 5
+    - 128
+  label: 取脈入式
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d3
+    span:
+    - body
+    - 128
+    - 165
+  label: 寸關尺義
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d4
+    span:
+    - body
+    - 165
+    - 229
+  label: 六部所主
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d5
+    span:
+    - body
+    - 229
+    - 276
+  label: 五臟浮沉
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d6
+    span:
+    - body
+    - 276
+    - 322
+  label: 取脈有權
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d7
+    span:
+    - body
+    - 322
+    - 392
+  label: 五臟經脈
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d8
+    span:
+    - body
+    - 392
+    - 443
+  label: 五臟病脈
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d9
+    span:
+    - body
+    - 443
+    - 547
+  label: 五臟死脈
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d10
+    span:
+    - body
+    - 547
+    - 2770
+  label: 諸脈狀主病
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d11
+    span:
+    - body
+    - 2770
+    - 3229
+  label: 怪脈類
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d12
+    span:
+    - body
+    - 3229
+    - 3788
+  label: 婦人脈法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d13
+    span:
+    - body
+    - 3788
+    - 3936
+  label: 小兒脈法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eb040_jc_001-d3.d2d14
+    span:
+    - body
+    - 3936
+    - 4171
+  label: 諸病宜忌脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 7669
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 7669
+  label: 上達篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d2
+    span:
+    - body
+    - 5
+    - 244
+  label: 脈位法天論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d3
+    span:
+    - body
+    - 244
+    - 569
+  label: 大小腸脈在兩寸間
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d4
+    span:
+    - body
+    - 569
+    - 953
+  label: 三焦脈在右尺辨
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d5
+    span:
+    - body
+    - 953
+    - 1087
+  label: 寸口者脈之大會附小兒三關
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d6
+    span:
+    - body
+    - 1087
+    - 1174
+  label: 脈有神機
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d7
+    span:
+    - body
+    - 1174
+    - 1418
+  label: 三部九候
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d8
+    span:
+    - body
+    - 1418
+    - 1605
+  label: 七診
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d9
+    span:
+    - body
+    - 1605
+    - 1635
+  label: 六殘
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d10
+    span:
+    - body
+    - 1635
+    - 1737
+  label: 反關脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d11
+    span:
+    - body
+    - 1737
+    - 1968
+  label: 上魚脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d12
+    span:
+    - body
+    - 1968
+    - 2195
+  label: 上下來去至止
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d13
+    span:
+    - body
+    - 2195
+    - 2352
+  label: 陰陽大法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d14
+    span:
+    - body
+    - 2352
+    - 2489
+  label: 陰陽相乘相伏
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d15
+    span:
+    - body
+    - 2489
+    - 2541
+  label: 重陰重陽
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d16
+    span:
+    - body
+    - 2541
+    - 2587
+  label: 脫陰脫陽
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d17
+    span:
+    - body
+    - 2587
+    - 2615
+  label: 陰陽絕
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d18
+    span:
+    - body
+    - 2615
+    - 2823
+  label: 分析臟腑陰陽盛衰
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d19
+    span:
+    - body
+    - 2823
+    - 2886
+  label: 脈無根
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d20
+    span:
+    - body
+    - 2886
+    - 3072
+  label: 上部有脈下部無脈下部有脈上部無脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d21
+    span:
+    - body
+    - 3072
+    - 3124
+  label: 經絡虛實
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d22
+    span:
+    - body
+    - 3124
+    - 3257
+  label: 有力無力
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d23
+    span:
+    - body
+    - 3257
+    - 3318
+  label: 傷寒脈大法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d24
+    span:
+    - body
+    - 3318
+    - 3363
+  label: 脈不再見
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d25
+    span:
+    - body
+    - 3363
+    - 3671
+  label: 胃氣為本
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d26
+    span:
+    - body
+    - 3671
+    - 3749
+  label: 丹溪候胃氣法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d27
+    span:
+    - body
+    - 3749
+    - 3854
+  label: 推法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d28
+    span:
+    - body
+    - 3854
+    - 3933
+  label: 脈有亢制
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d29
+    span:
+    - body
+    - 3933
+    - 4043
+  label: 脈有乘侮
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d30
+    span:
+    - body
+    - 4043
+    - 4117
+  label: 男女脈異
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d31
+    span:
+    - body
+    - 4117
+    - 4236
+  label: 老少脈異
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d32
+    span:
+    - body
+    - 4236
+    - 4269
+  label: 脈合形性
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d33
+    span:
+    - body
+    - 4269
+    - 4324
+  label: 色脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d34
+    span:
+    - body
+    - 4324
+    - 4375
+  label: 脈知得病之期
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d35
+    span:
+    - body
+    - 4375
+    - 4555
+  label: 真臟脈見決死期
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d36
+    span:
+    - body
+    - 4555
+    - 4680
+  label: 人迎寸口
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d37
+    span:
+    - body
+    - 4680
+    - 4803
+  label: 靈樞脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d38
+    span:
+    - body
+    - 4803
+    - 5190
+  label: 運氣脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d39
+    span:
+    - body
+    - 5190
+    - 5345
+  label: 方宜脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d40
+    span:
+    - body
+    - 5345
+    - 5441
+  label: 十二經不復朝於寸口
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d41
+    span:
+    - body
+    - 5441
+    - 5568
+  label: 奇經督脈衝脈任脈見於寸口
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d42
+    span:
+    - body
+    - 5568
+    - 5772
+  label: 手檢圖脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d43
+    span:
+    - body
+    - 5772
+    - 5957
+  label: 一臟無氣四歲死辨
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d44
+    span:
+    - body
+    - 5957
+    - 6152
+  label: 從證不從脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d45
+    span:
+    - body
+    - 6152
+    - 6334
+  label: 從脈不從證
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d46
+    span:
+    - body
+    - 6334
+    - 6402
+  label: 形肉已脫九候雖調猶死
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d47
+    span:
+    - body
+    - 6402
+    - 6590
+  label: 七診雖見九候皆從者不死
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d48
+    span:
+    - body
+    - 6590
+    - 6819
+  label: 趺陽太谿太衝
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d49
+    span:
+    - body
+    - 6819
+    - 6979
+  label: 太素脈論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d50
+    span:
+    - body
+    - 6979
+    - 7223
+  label: 太素脈可採之句
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eb040_jc_003-d4.d2d51
+    span:
+    - body
+    - 7223
+    - 7669
+  label: 脈案格式
+  type: section
+  level: 3
+hash: sha256:10e4bbe9318896c3b5bf831468aeae48bccd91ae80e1af0b8347d4b30b9b6b03
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
