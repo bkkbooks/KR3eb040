@@ -17,11 +17,11 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3eb040_000-jc.yaml, hash: 'sha256:a95d025fd8377bf477f3c1052f26187f8a261851e6e965b32b1a8bd10cc7f835'}
+  - {seq: 0, filename: KR3eb040_000-jc.yaml, hash: 'sha256:3cb340fe78d40d5e8b13dcc30c3916abf382872b036d7d71c1b462e0e68baa26'}
   - {seq: 1, filename: KR3eb040_001-jc.yaml, hash: 'sha256:d9d0bf1805e6c7e852e101193a43bd53ff49583f97a1332d28bbfa557bc2b278'}
   - {seq: 3, filename: KR3eb040_003-jc.yaml, hash: 'sha256:73a62643526f6316e9372c7ec053e422d892529a79898e9e7a7d08a45352e59f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eb040_000-jc.markers.yaml, hash: 'sha256:853943b1a56b03e4a71491a2ef9bdc70c6584c28efc679181fb0bbe1ed5360ae'}
+  - {seq: 0, role: markers, filename: assets/KR3eb040_000-jc.markers.yaml, hash: 'sha256:a4448c6d20ac625f6a8916eaf71f4e853a14cafcd35236504674aff876a4473c'}
   - {seq: 1, role: markers, filename: assets/KR3eb040_001-jc.markers.yaml, hash: 'sha256:dfb7bfb1816d888b1d7ba13c5e9aeb00f63df4e9e3898789556b1553011d8675'}
   - {seq: 3, role: markers, filename: assets/KR3eb040_003-jc.markers.yaml, hash: 'sha256:c2d7d10742dda37d75eff5f1ba32d322825fb969d840ca11803f4a23a6eef8df'}
 table_of_contents:
@@ -29,7 +29,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eb040_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 357
   label: 自序
@@ -705,4 +705,4 @@ table_of_contents:
   label: 脈案格式
   type: section
   level: 3
-hash: sha256:6633b91439ce91c31a161b02fe1a35895df739a318bc718162174f8f9da92396
+hash: sha256:dcdf5d9afc8b0cab0a1b8321fd69c9785f9b896c77158265fe6cb39a4059f1bf
